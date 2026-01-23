@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta chrset=""UTF-8/>
+    <title>Create Account</title>
+    <link rel="stylesheet" href="auth.css"/>
+</head>
+<body>
+  <div class="auth-container">
+    <h1>Create your account</h1>
+    <p class="'subtitle">
+      Draft advocate-reviewed legal documents in minutes.
+    </p>
+    <form method="POST" action="/auth/signup">
+      <label>Full Name</label>
+      <input type="text" name="full_name" required/>
+
+      <label>Email</label>
+      <input type="'email" name="email" required/>
+
+      <label>Maobile Number</label>
+      <input type="'tel" name="mobile" pattern="[0-9]{10}" required/>
+
+      <label>Password</label>
+      <input type="password" name="password" minlength="8" required/>
+      <label>Confirm password</label>
+      <input type="password" name="confirm_password" minlength="8" reuired/>
+
+      <div class="consent">
+        <input type="checkbox" name="consent" required/>
+        <span>
+          I agree to the 
+          <a href="/terms" target="_blank">Terms pf service</a>
+          and
+          <a href="/privacy" target="_blank">Privacy Policy</a>
+        </span>
+      </div>
+      <button type="submit">Create Account</button>
+    </form>
+    <p class="switch">
+      Already have an account?
+      <a href="login.html">Login</a>
+    </p>
+    <p class="trust">
+      🔒 Secure • Advocate-Reviewed • No spam
+    </p>
+  </div>
+</body>
+</html>
